@@ -1,7 +1,7 @@
 ---
 - name: Install socat
   become: true
-  ansible.builtin.apt:
+  ansible.builtin.dnf:
     name: socat
     state: present
   when: letsencrypt_issue_mode == "standalone"
